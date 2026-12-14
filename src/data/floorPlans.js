@@ -1,7 +1,7 @@
 import { normalizePropertyName, slugify } from './utils.js';
 
-export const LAST_UPDATED = "December 07, 2026";
-export const LAST_UPDATED_ISO = "2026-12-07T17:46:59.468059";
+export const LAST_UPDATED = "December 14, 2026";
+export const LAST_UPDATED_ISO = "2026-12-14T23:47:15.742630";
 
 const RAW_FLOOR_PLANS = [
   {
@@ -4824,16 +4824,16 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "",
     "minPrice": 1144,
     "maxPrice": 1144,
-    "availability": "Waitlist",
+    "availability": "Limited Availability",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/07d23f1b-0d4b-4442-be61-86b7d4892f0a/673_Furnished-2-Bed-2-Bath-Turin-01-copy.png?width=660&height=446&ext=.png",
     "dataWarning": null,
     "pros": [
-      "Fully furnished options available"
+      "Fully furnished options available",
+      "Direct lease available"
     ],
     "cons": [
-      "Shared bathroom (2 residents sharing 0 baths)",
-      "Waitlist status (limited immediate spots)"
+      "Shared bathroom (2 residents sharing 0 baths)"
     ]
   },
   {
@@ -4949,7 +4949,7 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "",
     "minPrice": 619,
     "maxPrice": 904,
-    "availability": "Available",
+    "availability": "Limited Availability",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/d738d797-992c-45fd-82b8-43c49616aee9/672-Furnished-3-Bed-2-Bath-Rio-Grande-Furn-Loft-01.png?width=756&height=510&ext=.png",
     "dataWarning": null,
@@ -5013,17 +5013,17 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "",
     "minPrice": 889,
     "maxPrice": 979,
-    "availability": "Limited Availability",
+    "availability": "Waitlist",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/2ff8a63f-dbc2-48a5-a5dd-13c518bfb5ec/672_3-Bed-2-Bath-San-Pedro-FURNISHED-copy.png?width=2750&height=1855&ext=.png",
     "dataWarning": null,
     "pros": [
       "Fully furnished options available",
-      "Budget-friendly rent (under $1,000/mo)",
-      "Direct lease available"
+      "Budget-friendly rent (under $1,000/mo)"
     ],
     "cons": [
-      "Shared bathroom (3 residents sharing 0 baths)"
+      "Shared bathroom (3 residents sharing 0 baths)",
+      "Waitlist status (limited immediate spots)"
     ]
   },
   {
@@ -5179,18 +5179,18 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "",
     "minPrice": 754,
     "maxPrice": 954,
-    "availability": "Limited Availability",
+    "availability": "Waitlist",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/bf63ed5e-84b4-45ff-b4bb-4c8614b84178/672_1-bd-1-bath-W-LOFT-Seton-SMART-FURNISHED-copy.png?width=2750&height=1855&ext=.png",
     "dataWarning": null,
     "pros": [
       "Fully furnished options available",
       "Budget-friendly rent (under $1,000/mo)",
-      "Affordable SMART housing program rate",
-      "Direct lease available"
+      "Affordable SMART housing program rate"
     ],
     "cons": [
-      "Shared bathroom (2 residents sharing 0 baths)"
+      "Shared bathroom (2 residents sharing 0 baths)",
+      "Waitlist status (limited immediate spots)"
     ]
   },
   {
@@ -5617,7 +5617,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 1.0,
     "sqFt": "359-387",
     "minPrice": 1650,
-    "maxPrice": 1945,
+    "maxPrice": 1900,
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83741_100181119_11874_1320498_5ebd99f17833e4.19544099262-1.jpg",
@@ -6161,7 +6161,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 4.0,
     "sqFt": "1645",
     "minPrice": 1215,
-    "maxPrice": 1265,
+    "maxPrice": 1349,
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83767_100181119_11872_1320498_5ebeb48b2e1f51.04488113226-1.jpg",
@@ -6351,7 +6351,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 2.0,
     "sqFt": "964",
     "minPrice": 835,
-    "maxPrice": 1125,
+    "maxPrice": 1155,
     "availability": "Available",
     "url": "https://legacyonrio.com/floorplans/",
     "imagePath": "https://legacyonrio.com/wp-content/uploads/2026/03/10_legacy-on-rio-floorplan-C2.1.jpg",
@@ -6876,7 +6876,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 3.0,
     "sqFt": "1009",
     "minPrice": 1805,
-    "maxPrice": 1865,
+    "maxPrice": 1915,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/08/C5_Alt.jpg",
@@ -6919,7 +6919,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 1,
     "baths": 1.0,
     "sqFt": "516",
-    "minPrice": 2890,
+    "minPrice": 2800,
     "maxPrice": 2965,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
@@ -6943,17 +6943,16 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "572",
     "minPrice": 1025,
     "maxPrice": 1285,
-    "availability": "Sold Out",
+    "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_A1_572.jpg",
     "dataWarning": null,
     "pros": [
       "Maximum privacy (no roommates)",
-      "Fully furnished options available"
+      "Fully furnished options available",
+      "Direct lease available"
     ],
-    "cons": [
-      "Currently sold out / waitlist only"
-    ]
+    "cons": []
   },
   {
     "property": "Mark Uptown",
@@ -6962,8 +6961,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 1,
     "baths": 1.0,
     "sqFt": "553",
-    "minPrice": 2575,
-    "maxPrice": 2575,
+    "minPrice": 2500,
+    "maxPrice": 2500,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_A2_553.jpg",
@@ -6984,8 +6983,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 1,
     "baths": 1.0,
     "sqFt": "591",
-    "minPrice": 2725,
-    "maxPrice": 2725,
+    "minPrice": 2600,
+    "maxPrice": 2600,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_A3_591.jpg",
@@ -7006,8 +7005,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 1,
     "baths": 1.0,
     "sqFt": "663",
-    "minPrice": 2635,
-    "maxPrice": 2635,
+    "minPrice": 2510,
+    "maxPrice": 2510,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_A4_712.jpg",
@@ -7028,8 +7027,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 2,
     "baths": 2.0,
     "sqFt": "857",
-    "minPrice": 1995,
-    "maxPrice": 1995,
+    "minPrice": 1915,
+    "maxPrice": 1915,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/633dbcd5f03b56.04377062334.jpg",
@@ -7050,7 +7049,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 2,
     "baths": 2.0,
     "sqFt": "775",
-    "minPrice": 1800,
+    "minPrice": 1715,
     "maxPrice": 1850,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
@@ -7070,8 +7069,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 2,
     "baths": 2.0,
     "sqFt": "778",
-    "minPrice": 1285,
-    "maxPrice": 1285,
+    "minPrice": 1255,
+    "maxPrice": 1255,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_B2_775.jpg",
@@ -7091,7 +7090,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 2,
     "baths": 2.0,
     "sqFt": "944",
-    "minPrice": 1850,
+    "minPrice": 1805,
     "maxPrice": 1955,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
@@ -7197,7 +7196,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 3,
     "baths": 3.0,
     "sqFt": "1404",
-    "minPrice": 1720,
+    "minPrice": 1675,
     "maxPrice": 1720,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
@@ -7218,8 +7217,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 3,
     "baths": 3.0,
     "sqFt": "1104",
-    "minPrice": 1285,
-    "maxPrice": 1285,
+    "minPrice": 1255,
+    "maxPrice": 1255,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_C3_1104.jpg",
@@ -7239,8 +7238,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 3,
     "baths": 3.0,
     "sqFt": "1047",
-    "minPrice": 1535,
-    "maxPrice": 1535,
+    "minPrice": 1510,
+    "maxPrice": 1510,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_C4_TH-Combined.jpg",
@@ -7281,7 +7280,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1295",
-    "minPrice": 1460,
+    "minPrice": 1435,
     "maxPrice": 1610,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
@@ -7303,7 +7302,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 4.0,
     "sqFt": "1257",
     "minPrice": 1334,
-    "maxPrice": 1470,
+    "maxPrice": 1575,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_D2_1318.jpg",
@@ -7322,7 +7321,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1345",
-    "minPrice": 1450,
+    "minPrice": 1425,
     "maxPrice": 1480,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
@@ -7342,7 +7341,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1345",
-    "minPrice": 1500,
+    "minPrice": 1405,
     "maxPrice": 1515,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
@@ -7362,8 +7361,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1366",
-    "minPrice": 1285,
-    "maxPrice": 1285,
+    "minPrice": 1255,
+    "maxPrice": 1255,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_D4_1538.jpg",
@@ -7383,8 +7382,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1519",
-    "minPrice": 1880,
-    "maxPrice": 1880,
+    "minPrice": 1790,
+    "maxPrice": 1840,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_D5_1561.jpg",
@@ -7394,7 +7393,6 @@ const RAW_FLOOR_PLANS = [
       "Fully furnished options available"
     ],
     "cons": [
-      "Premium pricing tier",
       "Currently sold out / waitlist only"
     ]
   },
@@ -7405,7 +7403,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 4.0,
     "sqFt": "1546",
-    "minPrice": 1745,
+    "minPrice": 1685,
     "maxPrice": 1745,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
@@ -7426,7 +7424,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 5,
     "baths": 5.0,
     "sqFt": "1562",
-    "minPrice": 1475,
+    "minPrice": 1280,
     "maxPrice": 1485,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
@@ -7447,7 +7445,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 5,
     "baths": 5.0,
     "sqFt": "1519",
-    "minPrice": 1450,
+    "minPrice": 1405,
     "maxPrice": 1560,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
@@ -7487,7 +7485,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 5,
     "baths": 5.0,
     "sqFt": "1588",
-    "minPrice": 1425,
+    "minPrice": 1270,
     "maxPrice": 1485,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
@@ -7527,7 +7525,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 5,
     "baths": 5.0,
     "sqFt": "1657",
-    "minPrice": 1510,
+    "minPrice": 1335,
     "maxPrice": 1525,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
@@ -7547,8 +7545,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 5,
     "baths": 5.0,
     "sqFt": "1657",
-    "minPrice": 1340,
-    "maxPrice": 1340,
+    "minPrice": 1350,
+    "maxPrice": 1350,
     "availability": "Sold Out",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/E6A.jpg",
@@ -7569,7 +7567,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 5.0,
     "sqFt": "1721",
     "minPrice": 1485,
-    "maxPrice": 1485,
+    "maxPrice": 1710,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
     "imagePath": "https://www.themarkatx.com/wp-content/uploads/2026/03/The-Mark-Austin-floorplan_E7_1771.jpg",
@@ -7609,7 +7607,7 @@ const RAW_FLOOR_PLANS = [
     "beds": 6,
     "baths": 6.0,
     "sqFt": "1908",
-    "minPrice": 1520,
+    "minPrice": 1255,
     "maxPrice": 1530,
     "availability": "Available",
     "url": "https://themarkatx.com/floorplans/",
@@ -7631,17 +7629,17 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "520",
     "minPrice": 1900,
     "maxPrice": 2080,
-    "availability": "Available",
+    "availability": "Sold Out",
     "url": "https://moontoweratx.com/floorplans/",
     "imagePath": "https://moontoweratx.com/wp-content/uploads/2026/03/5fa420eb99e146.04543478938.jpg",
     "dataWarning": null,
     "pros": [
       "Maximum privacy (no roommates)",
-      "Fully furnished options available",
-      "Direct lease available"
+      "Fully furnished options available"
     ],
     "cons": [
-      "Premium pricing tier"
+      "Premium pricing tier",
+      "Currently sold out / waitlist only"
     ]
   },
   {
@@ -8153,7 +8151,7 @@ const RAW_FLOOR_PLANS = [
     "baths": 3.0,
     "sqFt": "1222",
     "minPrice": 960,
-    "maxPrice": 1010,
+    "maxPrice": 1059,
     "availability": "Available",
     "url": "https://theninewestcampus.com/floorplans/",
     "imagePath": "https://theninewestcampus.com/wp-content/uploads/2026/03/5da5cd78171f52.47368702558.png",
@@ -8279,7 +8277,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/the-waldorf-2-bedroom--644886",
     "imagePath": "https://yugo.com/resource/blob/644646/8f64573fe986f0ffd3ab5b8514a65cb0/waldorfjpg-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8299,7 +8297,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/the-ramble-3-bedroom-644882",
     "imagePath": "https://yugo.com/resource/blob/644644/701817dd04c673a14e373714899749c3/ramblejpg-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8319,7 +8317,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/the-henry-4-bedroom-644826",
     "imagePath": "https://yugo.com/resource/blob/644818/0ec8cf6494fde56d6c4a0ea0d2f8a835/yugo-austinwaterloo-2208dsc-8408-edit-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8339,7 +8337,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/the-proper-4-bedroom-644880",
     "imagePath": "https://yugo.com/resource/blob/644868/7bd606de1b28510699a117d0502bbe56/yugo-austinwaterloo-2005dsc-8492-edit-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8359,7 +8357,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/the-crawford-4-bedroom-644816",
     "imagePath": "https://yugo.com/resource/blob/644814/ec80ecc3a220f4b66dc11dd16729826b/crawford-rendering-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8379,7 +8377,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/the-joule-4-bedroom-644856",
     "imagePath": "https://yugo.com/resource/blob/644848/f313ca64d6d2b322bcaa4706caa3cbea/yugo-austinwaterloo-1309dsc-8213-edit-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8399,7 +8397,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/penthouse-on-30-5-bed-5-bath-644812",
     "imagePath": "https://yugo.com/resource/blob/678704/622893bc48a30c7982ce0d48204faf7e/yugo-website-photo-edits-1--data.png",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8421,7 +8419,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/the-hoxton-6-bed-6-bath-644844",
     "imagePath": "https://yugo.com/resource/blob/644828/ed546a0be77a6ae92b8ef0125a11d2a1/yugo-austinwaterloo-1902dsc-8330-edit-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8441,7 +8439,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/the-zaza-6-bed-6-bath-644892",
     "imagePath": "https://yugo.com/resource/blob/644888/3571ab23ea6d00ba449928908529fbbd/4b-kitchen-henry-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8461,7 +8459,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/the-ivy-studio-644846",
     "imagePath": "https://yugo.com/resource/blob/644634/d1e530a3406394574713fab111c7851f/ivyjpg-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8482,7 +8480,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-waterloo/the-moxy-studio-644866",
     "imagePath": "https://yugo.com/resource/blob/644858/61a5f2b53e8ce8b47d866d4e95c99aea/yugo-austinwaterloo-2206dsc-8141-edit-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available"
     ],
@@ -8502,7 +8500,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/2-bed-1-bath-classic-642684",
     "imagePath": "https://yugo.com/resource/blob/642682/06a8809735afa2ddca981dbbfd88fdc7/corner2x1-classic-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8523,7 +8521,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/4-bed-4-bath-642680",
     "imagePath": "https://yugo.com/resource/blob/642470/d7bff86d85929bb2e6845fe8cc65a3d0/yugo-austincorner-207-15-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8543,7 +8541,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/2-bed-1-bath-deluxe-642688",
     "imagePath": "https://yugo.com/resource/blob/642686/654da7c92da01842acbdfb89257ab988/corner-2x1-deluxe-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8564,7 +8562,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/2-bed-1-bath-plus-642690",
     "imagePath": "https://yugo.com/resource/blob/642362/12483154fb9764e1dcbdc75066cfbcd1/yugo-austincorner-502-3-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8585,7 +8583,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/2-bed-1-5-bath-loft-642692",
     "imagePath": "https://yugo.com/resource/blob/642360/6d871285bc6806efc64cce28c2650582/yugo-austincorner-702-9-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8604,7 +8602,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/3-bed-2-bath-deluxe-642700",
     "imagePath": "https://yugo.com/resource/blob/642394/8e4c6e697f748eb0b60b23c1c4911e5a/yugo-austincorner-605-11-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8625,7 +8623,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/3-bed-2-bath-plus-642702",
     "imagePath": "https://yugo.com/resource/blob/642408/61b3a3ecd544bc6acc1b152d8eaaa56e/yugo-austincorner-705-10-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Budget-friendly rent (under $1,000/mo)",
@@ -8647,7 +8645,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/3-bed-3-bath-classic-642704",
     "imagePath": "https://yugo.com/resource/blob/642598/62dbdac85273d59da7a942dd84eac42a/yugo-austin-corner-room-type-1-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -8667,7 +8665,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/4-bed-3-bath-classic-642708",
     "imagePath": "https://yugo.com/resource/blob/642466/b659f6c3226ced47ee392a52c653d409/yugo-austincorner-501-8-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8688,7 +8686,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/4-bed-3-bath-plus-642712",
     "imagePath": "https://yugo.com/resource/blob/642710/59726029d7d52299abb42b50ece4e4c9/corner-4x3-plus-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8709,7 +8707,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/5-bed-4-bath-642718",
     "imagePath": "https://yugo.com/resource/blob/642716/37f0699f29844a60d236f8d79ee013c1/corner-5x4-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8730,7 +8728,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/2-bed-2-bath-642694",
     "imagePath": "https://yugo.com/resource/blob/642600/9602f01b68740f4321ef95682a12b57d/yugo-austin-corner-room-type-3-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available"
@@ -8751,7 +8749,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/3-bed-2-bath-classic-642698",
     "imagePath": "https://yugo.com/resource/blob/642452/b67306dafca0fe5891b4a916a92cc286/yugo-austincorner-701-701-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available"
     ],
@@ -8772,7 +8770,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-corner/3-bed-3-bath-loft-642678",
     "imagePath": "https://yugo.com/resource/blob/642438/360cb7c59c6acdc12a56543eb7c4e7cf/yugo-austincorner-704-20-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available"
@@ -8793,7 +8791,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/3-bed-1-bath-loft-643544",
     "imagePath": "https://yugo.com/resource/blob/643264/e448744aafb77eb0321bd5c13dece443/3047-1169248-59e68f28d5f373192-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8814,7 +8812,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/4-bed-2-bath-classic-643552",
     "imagePath": "https://yugo.com/resource/blob/643550/85ac3d732dfa3002e5b79753d38e777e/4x2-classic-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8835,7 +8833,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/4-bed-2-bath-deluxe-643554",
     "imagePath": "https://yugo.com/resource/blob/643260/9be89b946f6f50e75dcb46b7d4f6fa52/3045-1169248-59e68f28986598852-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8856,7 +8854,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/4-bed-2-bath-plus-643558",
     "imagePath": "https://yugo.com/resource/blob/643276/65042ae1226de65685e47ae9da3faf59/3055-1169248-59e68f66c66a51252-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8877,7 +8875,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/4-bed-3-bath-classic-643560",
     "imagePath": "https://yugo.com/resource/blob/643254/d24c43070577afdb1ccf69a21879b969/3042-1169248-59e68f0b134562892-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8898,7 +8896,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/4-bed-3-bath-plus-643564",
     "imagePath": "https://yugo.com/resource/blob/643562/c0cc34974b77d628fb07d1ee0b6a300c/nueces-4x3-plus-data.png",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8919,7 +8917,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/5-bed-2-bath-loft-643568",
     "imagePath": "https://yugo.com/resource/blob/643566/45e128c71e30a06270af54ec8dbbf756/nueces-5x2-loft-data.png",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8940,7 +8938,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/5-bed-3-bath-loft-643572",
     "imagePath": "https://yugo.com/resource/blob/643570/bc30fb703b586c212442ca89bfa4e6c3/nueces-5x3-loft-data.png",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8961,7 +8959,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/5-bed-3-bath-plus-643576",
     "imagePath": "https://yugo.com/resource/blob/643574/cb3c06ab1d5b73156c56072838bfeb0c/nueces-5x3-plus-data.png",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8982,7 +8980,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/2-bed-1-bath-loft-643540",
     "imagePath": "https://yugo.com/resource/blob/643278/d7216d6ff5e5213db7e612b4084c4cf5/3056-1169248-59e68f66e10c59802-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available"
     ],
@@ -9003,7 +9001,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/2-bed-1-bath-plus-643542",
     "imagePath": "https://yugo.com/resource/blob/643278/d7216d6ff5e5213db7e612b4084c4cf5/3056-1169248-59e68f66e10c59802-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available"
     ],
@@ -9024,7 +9022,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/3-bed-2-bath-loft-643548",
     "imagePath": "https://yugo.com/resource/blob/643546/86881011906032f7f06dcf2bffeaf050/nueces-3x2-loft-data.png",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available"
     ],
@@ -9045,7 +9043,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/4-bed-2-bath-loft-643556",
     "imagePath": "https://yugo.com/resource/blob/643276/65042ae1226de65685e47ae9da3faf59/3055-1169248-59e68f66c66a51252-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available"
     ],
@@ -9066,7 +9064,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/studio-classic-643578",
     "imagePath": "https://yugo.com/resource/blob/643258/e78271ec97a3249bb956f586f9912e03/3044-1169248-59e68f28801c59292-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available"
     ],
@@ -9086,7 +9084,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://yugo.com/en-us/global/united-states-of-america/austin-tx/yugo-austin-nueces/studio-plus-643580",
     "imagePath": "https://yugo.com/resource/blob/643276/65042ae1226de65685e47ae9da3faf59/3055-1169248-59e68f66c66a51252-data.jpg",
-    "dataWarning": null,
+    "dataWarning": "cached",
     "pros": [
       "Fully furnished options available"
     ],
@@ -9832,7 +9830,7 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "",
     "minPrice": null,
     "maxPrice": null,
-    "availability": "<span>LIMITED AVAILABILITY FOR FALL 27 </span>",
+    "availability": "<span>LIMITED AVAILABILITY </span>",
     "url": "https://villasonrio.com/floor-plans/",
     "imagePath": "https://medialibrarycf.entrata.com/15647/MLv3/4/23/2024/07/30/111741/66a92035ab5ec4.73675039497.png",
     "dataWarning": null,

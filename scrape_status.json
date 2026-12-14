@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-07T17:46:59.482152",
+  "run_at": "2026-12-14T23:47:15.754236",
   "total_properties": 48,
-  "ok": 45,
-  "warnings": 3,
+  "ok": 42,
+  "warnings": 6,
   "properties": [
     {
       "property": "2400 Nueces Apartments",
@@ -86,18 +86,21 @@
     },
     {
       "property": "Waterloo Austin",
-      "status": "ok",
-      "count": 11
+      "status": "cached",
+      "count": 11,
+      "note": "live scrape returned 0 results"
     },
     {
       "property": "Yugo Austin Corner",
-      "status": "ok",
-      "count": 14
+      "status": "cached",
+      "count": 14,
+      "note": "live scrape returned 0 results"
     },
     {
       "property": "Yugo Austin Space",
-      "status": "ok",
-      "count": 15
+      "status": "cached",
+      "count": 15,
+      "note": "live scrape returned 0 results"
     },
     {
       "property": "Villas on Rio",
