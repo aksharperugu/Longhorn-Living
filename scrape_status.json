@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-14T23:47:15.754236",
+  "run_at": "2026-12-21T13:44:19.092601",
   "total_properties": 48,
-  "ok": 42,
-  "warnings": 6,
+  "ok": 41,
+  "warnings": 7,
   "properties": [
     {
       "property": "2400 Nueces Apartments",
@@ -61,8 +61,9 @@
     },
     {
       "property": "The Standard at Austin",
-      "status": "ok",
-      "count": 27
+      "status": "cached",
+      "count": 27,
+      "note": "live scrape returned 0 results"
     },
     {
       "property": "Legacy on Rio",
