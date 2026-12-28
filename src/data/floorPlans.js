@@ -1,7 +1,7 @@
 import { normalizePropertyName, slugify } from './utils.js';
 
-export const LAST_UPDATED = "December 21, 2026";
-export const LAST_UPDATED_ISO = "2026-12-21T13:44:18.940160";
+export const LAST_UPDATED = "December 28, 2026";
+export const LAST_UPDATED_ISO = "2026-12-28T15:00:35.039107";
 
 const RAW_FLOOR_PLANS = [
   {
@@ -4800,8 +4800,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 3,
     "baths": 0.0,
     "sqFt": "",
-    "minPrice": 874,
-    "maxPrice": 964,
+    "minPrice": 899,
+    "maxPrice": 989,
     "availability": "Limited Availability",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/64ffa1eb-5b4f-40cc-8d7b-dde0f406b5a6/672_Furnished-3-Bed-2-Bath-Rio-Grande-01-copy.png?width=660&height=445&ext=.png",
@@ -4905,8 +4905,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 2,
     "baths": 0.0,
     "sqFt": "",
-    "minPrice": 1104,
-    "maxPrice": 1104,
+    "minPrice": 1129,
+    "maxPrice": 1129,
     "availability": "Waitlist",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/e47cedaf-50ed-4434-814d-f564e5839c51/672_2-Bed-1-Bath-Salado-FURNISHED-copy.png?width=2750&height=1855&ext=.png",
@@ -4947,8 +4947,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 4,
     "baths": 0.0,
     "sqFt": "",
-    "minPrice": 619,
-    "maxPrice": 904,
+    "minPrice": 644,
+    "maxPrice": 929,
     "availability": "Limited Availability",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/d738d797-992c-45fd-82b8-43c49616aee9/672-Furnished-3-Bed-2-Bath-Rio-Grande-Furn-Loft-01.png?width=756&height=510&ext=.png",
@@ -5011,8 +5011,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 3,
     "baths": 0.0,
     "sqFt": "",
-    "minPrice": 889,
-    "maxPrice": 979,
+    "minPrice": 914,
+    "maxPrice": 1004,
     "availability": "Waitlist",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/2ff8a63f-dbc2-48a5-a5dd-13c518bfb5ec/672_3-Bed-2-Bath-San-Pedro-FURNISHED-copy.png?width=2750&height=1855&ext=.png",
@@ -5200,8 +5200,8 @@ const RAW_FLOOR_PLANS = [
     "beds": 2,
     "baths": 0.0,
     "sqFt": "",
-    "minPrice": 804,
-    "maxPrice": 1004,
+    "minPrice": 829,
+    "maxPrice": 1029,
     "availability": "Waitlist",
     "url": "https://www.americancampus.com/student-apartments/tx/austin/texan-vintage/floor-plans",
     "imagePath": "https://www.americancampus.com/getmedia/bf63ed5e-84b4-45ff-b4bb-4c8614b84178/672_1-bd-1-bath-W-LOFT-Seton-SMART-FURNISHED-copy.png?width=2750&height=1855&ext=.png",
@@ -5621,7 +5621,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83741_100181119_11874_1320498_5ebd99f17833e4.19544099262-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Maximum privacy (no roommates)",
       "Fully furnished options available"
@@ -5642,7 +5642,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83742_100181119_11845_1320498_5ebd9a23eeb9a5.19859388402-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Maximum privacy (no roommates)",
       "Fully furnished options available"
@@ -5664,7 +5664,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/03/Standard-Austin-Floorplan-Ansley.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Maximum privacy (no roommates)",
       "Fully furnished options available"
@@ -5686,7 +5686,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83743_100181119_11846_1320498_5ebd9a9a65aa63.09354490266-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Maximum privacy (no roommates)",
       "Fully furnished options available"
@@ -5704,17 +5704,17 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "565",
     "minPrice": 2500,
     "maxPrice": 2560,
-    "availability": "Available",
+    "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83745_100181119_11849_1320498_5ebd9b7d0e0157.16301208471-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Maximum privacy (no roommates)",
-      "Fully furnished options available",
-      "Direct lease available"
+      "Fully furnished options available"
     ],
     "cons": [
-      "Premium pricing tier"
+      "Premium pricing tier",
+      "Currently sold out / waitlist only"
     ]
   },
   {
@@ -5729,7 +5729,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83746_100181119_11850_1320498_5ebd9ca0751de6.02360033911-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Maximum privacy (no roommates)",
       "Fully furnished options available"
@@ -5750,7 +5750,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83747_100181119_11851_1320498_5ebd9d2f9998a5.66839478524-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Maximum privacy (no roommates)",
       "Fully furnished options available"
@@ -5772,7 +5772,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83749_100181119_11853_1320498_5ebd9de644d903.18796945741-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -5792,7 +5792,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83750_100181119_11854_1320498_5ebd9e56bbb930.76451911308-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -5814,7 +5814,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83751_100181119_11855_1320498_5ebd9ece6dc165.33554069938-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -5836,7 +5836,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83752_100181119_11856_1320498_5ebd9fb2a7ca71.44127500460-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -5856,7 +5856,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83753_100181119_11857_1320498_5ebda2358963e5.11305762496-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available"
@@ -5878,7 +5878,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83748_100181119_11852_1320498_5ebda2af7db6f7.14964630799-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -5898,7 +5898,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83754_100181119_11858_1320498_5ebda2d1aa5841.86352671700-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -5918,7 +5918,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83755_100181119_11859_1320498_5ebeb262e30207.42585944291-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -5938,7 +5938,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83756_100181119_11860_1320498_5ebeb281a40713.87013734996-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available"
@@ -5959,7 +5959,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83758_100181119_11863_1320498_5ebeb2a35041f6.48004905271-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -5979,7 +5979,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83757_100181119_11861_1320498_5ebeb2cc8455d4.15586767401-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available"
@@ -6000,7 +6000,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83759_100181119_11864_1320498_5ebeb33ba57283.78655032778-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -6020,7 +6020,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83761_100181119_11866_1320498_5ebeb364889bc6.85946634117-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -6040,7 +6040,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83762_100181119_11867_1320498_5ebeb38d8b6222.48136670714-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Fully furnished options available"
     ],
@@ -6061,7 +6061,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83763_100181119_11868_1320498_5ebeb3b4e81b03.99878961322-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Fully furnished options available"
     ],
@@ -6082,7 +6082,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83760_100181119_11865_1320498_5ebeb41b44f2d8.79930197145-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available"
@@ -6103,7 +6103,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Sold Out",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83764_100181119_11869_1320498_5ebeb42d4034b4.09267331111-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available"
@@ -6124,7 +6124,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83765_100181119_11870_1320498_5ebeb4500d87e0.29525895307-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Private bathroom for every resident",
       "Fully furnished options available",
@@ -6144,7 +6144,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83766_100181119_11871_1320498_5ebeb47016f926.15065457399-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -6165,7 +6165,7 @@ const RAW_FLOOR_PLANS = [
     "availability": "Available",
     "url": "https://thestandardaustin.landmark-properties.com/floorplans/",
     "imagePath": "https://thestandardaustin.landmark-properties.com/wp-content/uploads/2026/09/83767_100181119_11872_1320498_5ebeb48b2e1f51.04488113226-1.jpg",
-    "dataWarning": "cached",
+    "dataWarning": null,
     "pros": [
       "Fully furnished options available",
       "Direct lease available"
@@ -8130,16 +8130,16 @@ const RAW_FLOOR_PLANS = [
     "sqFt": "1461",
     "minPrice": 1014,
     "maxPrice": 1014,
-    "availability": "Available",
+    "availability": "Sold Out",
     "url": "https://theninewestcampus.com/floorplans/",
     "imagePath": "https://theninewestcampus.com/wp-content/uploads/2026/03/5da5cd1606bfc6.07469590761.png",
     "dataWarning": null,
     "pros": [
-      "Fully furnished options available",
-      "Direct lease available"
+      "Fully furnished options available"
     ],
     "cons": [
-      "Shared bathroom (4 residents sharing 2 baths)"
+      "Shared bathroom (4 residents sharing 2 baths)",
+      "Currently sold out / waitlist only"
     ]
   },
   {
